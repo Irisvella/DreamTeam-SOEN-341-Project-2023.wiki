@@ -1,12 +1,12 @@
 Meeting 2: Tuesday Jan 30
 
 Present:
-Sarah Abellard
-Fatoumata Binta Barry
-Marina Girgis
-Souleymane Camara
-Andy Sun
-Suniel Ramos 
+* Sarah Abellard
+* Fatoumata Binta Barry
+* Marina Girgis
+* Souleymane Camara
+* Andy Sun
+* Suniel Ramos 
 
 Separating tasks: 
 
