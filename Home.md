@@ -1,3 +1,5 @@
 Welcome to the DreamTeam-SOEN-341-Project-2023 wiki!
 
-Add meeting minutes 
+Meeting minutes for the project:
+* Sprint 1: #1-2
+* Sprint 2: #3-
