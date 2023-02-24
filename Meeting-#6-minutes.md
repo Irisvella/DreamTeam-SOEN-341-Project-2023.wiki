@@ -17,7 +17,7 @@ We will need to work on making better user stories and having more meaningful co
 
 ### 3 additional features proposed: 
 * Search function 
-* Add labels for job posting 
+* Contact Us function
 * Priority listing 
 
 ### Planned work for Sprint 3: 
