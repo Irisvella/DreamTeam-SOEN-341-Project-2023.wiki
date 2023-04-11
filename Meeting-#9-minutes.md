@@ -5,14 +5,14 @@ Present:
 * Andy Sun
 * Suniel Ramos 
 * Fatoumata
-* Marina Girgis
+ * Marina Girgis
 
-* Back-end (admin and enhancement) : Andy and Souleymane
-* Dark mode: Fatou and Sarah
-* Unit testing: Sarah, Souleymane, Andy 
-* Search and repair (SonarQube) : waiting on ta
-* Logo: Suniel
-* Risk analysis and Acceptance testing: Marina 
+Back-end (admin and enhancement) : Andy and Souleymane
+Dark mode: Fatou and Sarah
+Unit testing: Sarah, Souleymane, Andy 
+Search and repair (SonarQube) : waiting on ta
+Logo: Suniel
+Risk analysis and Acceptance testing: Marina 
 
 
 Meeting 10:
